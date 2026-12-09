@@ -1,0 +1,8 @@
+{
+  "beschreibung": "Liest HP-Drucker aus: Firmware, Patronen, Füllstände, Auto-Update und Webdienste – nur lesen",
+  "tester_text": "Bitte mit dem HP OfficeJet Pro 9010 testen: Wird der Drucker automatisch gefunden (USB und WLAN)? Stimmen Füllstände, Firmware und die Anzeige für Auto-Update/Webdienste mit der Web-Oberfläche des Druckers überein?",
+  "links": [
+    { "name": "📘 Kurzanleitung", "url": "https://github.com/tinoknopp-rgb/DruckerCheck-Updates#readme", "info": "Download und Bedienung" },
+    { "name": "💻 DruckerCheck.exe", "url": "https://github.com/tinoknopp-rgb/DruckerCheck-Updates/releases/latest/download/DruckerCheck.exe", "info": "Immer die neueste Version" }
+  ]
+}
