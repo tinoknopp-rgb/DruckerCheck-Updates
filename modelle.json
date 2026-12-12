@@ -1,0 +1,18 @@
+{
+  "info": "Modell-Profile für DruckerCheck. muster = Regex auf den Modellnamen, sperr_version = erste Firmware, die Fremdchips sperrt (JJWW + Buchstabe). Dateien sind inoffiziell und ungeprüft.",
+  "modelle": [
+    {
+      "name": "HP OfficeJet Pro 9010-Serie (9010, 9012, 9014, 9015, 9016, 9019)",
+      "muster": "(?i)officejet\\s*(pro\\s*)?901[0-9]",
+      "sperr_version": "2546A",
+      "hinweis": "HP bietet kein Zurückstufen an. Beim 9010 fehlt laut Nutzern die Einstellung „Downgrade erlauben“. Ein erfolgreiches Downgrade ist nicht bestätigt.",
+      "quelle": "https://ybtoner.com/blogs/news/how-to-downgrade-hp-printer-firmware?page=2",
+      "dateien": [
+        { "version": "OJP9010_2103B (Windows)", "stand": "29.01.2021", "url": "https://drive.google.com/file/d/10LJDOmiZvj4t3aQdydSy4ZZSK_vxGJvd/view?usp=sharing" },
+        { "version": "OJP9010_2115A (Windows)", "stand": "27.04.2021", "url": "https://drive.google.com/file/d/1dJqvLh9T_YwkqBqSK0Dr2CG0jiN7SJf2/view?usp=sharing" },
+        { "version": "OJP9010_2313A (Windows)", "stand": "2023 (KW 13)", "url": "https://drive.google.com/file/d/19Kpnwp7Dq02SCZny74mf1NdQzqJ-zsL4/view?usp=sharing" },
+        { "version": "OfficeJet Pro 9010 (Mac)", "stand": "unbekannt", "url": "https://drive.google.com/file/d/1LU2v53WSPrNn6GqMT_J3hH4tIbHxIev0/view?usp=sharing" }
+      ]
+    }
+  ]
+}
