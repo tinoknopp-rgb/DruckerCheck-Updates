@@ -8,11 +8,35 @@
       "hinweis": "HP bietet kein Zurückstufen an. Beim 9010 fehlt laut Nutzern die Einstellung „Downgrade erlauben“. Ein erfolgreiches Downgrade ist nicht bestätigt.",
       "quelle": "https://ybtoner.com/blogs/news/how-to-downgrade-hp-printer-firmware?page=2",
       "dateien": [
-        { "version": "OJP9010_2103B (Windows)", "stand": "29.01.2021", "url": "https://drive.google.com/file/d/10LJDOmiZvj4t3aQdydSy4ZZSK_vxGJvd/view?usp=sharing" },
-        { "version": "OJP9010_2115A (Windows)", "stand": "27.04.2021", "url": "https://drive.google.com/file/d/1dJqvLh9T_YwkqBqSK0Dr2CG0jiN7SJf2/view?usp=sharing" },
-        { "version": "OJP9010_2313A (Windows)", "stand": "2023 (KW 13)", "url": "https://drive.google.com/file/d/19Kpnwp7Dq02SCZny74mf1NdQzqJ-zsL4/view?usp=sharing" },
-        { "version": "OfficeJet Pro 9010 (Mac)", "stand": "unbekannt", "url": "https://drive.google.com/file/d/1LU2v53WSPrNn6GqMT_J3hH4tIbHxIev0/view?usp=sharing" }
+        {
+          "version": "OJP9010_2103B (Windows)",
+          "stand": "29.01.2021",
+          "url": "https://drive.google.com/file/d/10LJDOmiZvj4t3aQdydSy4ZZSK_vxGJvd/view?usp=sharing"
+        },
+        {
+          "version": "OJP9010_2115A (Windows)",
+          "stand": "27.04.2021",
+          "url": "https://drive.google.com/file/d/1dJqvLh9T_YwkqBqSK0Dr2CG0jiN7SJf2/view?usp=sharing"
+        },
+        {
+          "version": "OJP9010_2313A (Windows)",
+          "stand": "2023 (KW 13)",
+          "url": "https://drive.google.com/file/d/19Kpnwp7Dq02SCZny74mf1NdQzqJ-zsL4/view?usp=sharing"
+        },
+        {
+          "version": "OfficeJet Pro 9010 (Mac)",
+          "stand": "unbekannt",
+          "url": "https://drive.google.com/file/d/1LU2v53WSPrNn6GqMT_J3hH4tIbHxIev0/view?usp=sharing"
+        }
       ]
+    },
+    {
+      "name": "HP DesignJet T120 / T520 (Plotter)",
+      "muster": "(?i)designjet\\s*t[15]20",
+      "sperr_version": "",
+      "hinweis": "Firmware heißt z. B. APP2CN2020AR (Jahr 20, Woche 20). Laut HP-Versionshinweisen behoben 1902ER und 1911BR eine „Patronen-Ablehnung“, 2020AR brachte HP-711B-Kompatibilität. Händler berichten, dass neuere Versionen Fremdpatronen sperren; eine feste Sperr-Version ist nicht belegt. Ältere Firmware gibt es nicht frei – nur auf Anfrage bei einem Ersatzteilhändler. Deshalb: Updates aus, Internet für den Plotter sperren.",
+      "quelle": "https://support.hp.com/soar-attachment/333/col76080-relnotesrevbc_2023.html",
+      "dateien": []
     }
   ]
 }
